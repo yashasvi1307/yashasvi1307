@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img">
+<title>The Intelligence Lab — custom visual asset</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#111914"/><stop offset="1" stop-color="#0B100D"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2B9B72"/><stop offset="1" stop-color="#55D6A2"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#29352D" stroke-width="0.7" opacity=".52"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="22" fill="url(#grid)" opacity=".72"/>
+
+<text x="55" y="55" fill="#E6B66A" font-family="monospace" font-size="14">ACTIVITY CHART / DATA NOT YET CONNECTED</text>
+<rect x="60" y="85" width="1080" height="250" rx="12" fill="#171F1A" stroke="#29352D"/>
+<path d="M120 130V290H1080" stroke="#78877D" fill="none"/>
+<path d="M120 170H1080" stroke="#29352D" stroke-dasharray="3 7"/><path d="M120 210H1080" stroke="#29352D" stroke-dasharray="3 7"/><path d="M120 250H1080" stroke="#29352D" stroke-dasharray="3 7"/>
+<text x="600" y="215" text-anchor="middle" fill="#B8C2BB" font-family="Georgia,serif" font-size="25">Awaiting activity export</text>
+<text x="600" y="250" text-anchor="middle" fill="#78877D" font-family="monospace" font-size="13">No conversation or daily activity series supplied</text>
+
+</svg>

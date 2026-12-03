@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img">
+<title>The Intelligence Lab — custom visual asset</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#111914"/><stop offset="1" stop-color="#0B100D"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2B9B72"/><stop offset="1" stop-color="#55D6A2"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#29352D" stroke-width="0.7" opacity=".52"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="22" fill="url(#grid)" opacity=".72"/>
+
+<path d="M105 205H1095" stroke="#29352D" stroke-width="4"/>
+<circle cx="150" cy="205" r="10" fill="#55D6A2"/><text x="150" y="150" text-anchor="middle" fill="#EEF4EF" font-family="monospace" font-size="17">2024</text><text x="150" y="250" text-anchor="middle" fill="#B8C2BB" font-family="sans-serif" font-size="13">B.Tech begins</text><circle cx="370" cy="205" r="10" fill="#E6B66A"/><text x="370" y="150" text-anchor="middle" fill="#EEF4EF" font-family="monospace" font-size="17">Internship</text><text x="370" y="250" text-anchor="middle" fill="#B8C2BB" font-family="sans-serif" font-size="13">MNNIT · ML</text><circle cx="590" cy="205" r="10" fill="#55D6A2"/><text x="590" y="150" text-anchor="middle" fill="#EEF4EF" font-family="monospace" font-size="17">Internship</text><text x="590" y="250" text-anchor="middle" fill="#B8C2BB" font-family="sans-serif" font-size="13">IBM PBEL · Web</text><circle cx="810" cy="205" r="10" fill="#E6B66A"/><text x="810" y="150" text-anchor="middle" fill="#EEF4EF" font-family="monospace" font-size="17">Internship</text><text x="810" y="250" text-anchor="middle" fill="#B8C2BB" font-family="sans-serif" font-size="13">IBM PBEL · Blockchain</text><circle cx="1030" cy="205" r="10" fill="#55D6A2"/><text x="1030" y="150" text-anchor="middle" fill="#EEF4EF" font-family="monospace" font-size="17">Hackathons</text><text x="1030" y="250" text-anchor="middle" fill="#B8C2BB" font-family="sans-serif" font-size="13">Finalist milestones</text>
+<text x="55" y="65" fill="#E6B66A" font-family="monospace" font-size="14" letter-spacing="3">MILESTONES / RESUME-DOCUMENTED</text>
+<text x="55" y="355" fill="#78877D" font-family="monospace" font-size="12">Exact dates were not supplied for internship and competition entries.</text>
+
+</svg>

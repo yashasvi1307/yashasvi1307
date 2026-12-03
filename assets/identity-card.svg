@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img">
+<title>The Intelligence Lab — custom visual asset</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#111914"/><stop offset="1" stop-color="#0B100D"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2B9B72"/><stop offset="1" stop-color="#55D6A2"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#29352D" stroke-width="0.7" opacity=".52"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="100%" height="100%" rx="22" fill="url(#bg)"/>
+<rect width="100%" height="100%" rx="22" fill="url(#grid)" opacity=".72"/>
+
+<rect x="35" y="35" width="1130" height="350" rx="18" fill="#171F1A" stroke="#29352D"/>
+<text x="75" y="90" fill="#E6B66A" font-family="monospace" font-size="14" letter-spacing="3">IDENTITY / 001</text>
+<text x="75" y="155" fill="#EEF4EF" font-family="Georgia,serif" font-size="43">Yashasvi Singh</text>
+<text x="77" y="194" fill="#55D6A2" font-family="monospace" font-size="17">AI-FOCUSED DEVELOPER  ·  B.TECH CSE</text>
+<text x="77" y="245" fill="#B8C2BB" font-family="sans-serif" font-size="18">Building with machine learning, language models, retrieval</text>
+<text x="77" y="274" fill="#B8C2BB" font-family="sans-serif" font-size="18">systems and full-stack engineering.</text>
+<rect x="77" y="315" width="180" height="34" rx="17" fill="#203B2E"/><text x="167" y="337" text-anchor="middle" fill="#55D6A2" font-family="monospace" font-size="12">AI / ML</text>
+<rect x="270" y="315" width="180" height="34" rx="17" fill="#302A1E"/><text x="360" y="337" text-anchor="middle" fill="#E6B66A" font-family="monospace" font-size="12">LLM + RAG</text>
+<rect x="463" y="315" width="210" height="34" rx="17" fill="#252D29"/><text x="568" y="337" text-anchor="middle" fill="#B8C2BB" font-family="monospace" font-size="12">SOFTWARE SYSTEMS</text>
+
+</svg>
